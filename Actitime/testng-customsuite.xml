@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Default suite">
+  <test name="Default test" verbose="2">
+    <classes>
+      <class name="com.actitime.user.CreateUser"/>
+     <class name="com.actitime.user.DeleteUser"/>
+    </classes>
+  </test> <!-- Default test -->
+</suite> <!-- Default suite -->
